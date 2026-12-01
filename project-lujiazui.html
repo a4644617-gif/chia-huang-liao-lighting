@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Green Massage 青籟養身 · 陸家嘴店的照明設計、專案影像與團隊資料。 Interior Lighting · Chia Huang Liao, Interior &amp; Theatre Lighting Designer.">
+  <title>Green Massage 青籟養身 · 陸家嘴店 · 廖嘉皇照明設計 | Interior Lighting · Chia Huang Liao</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="canonical" href="https://a4644617-gif.github.io/chia-huang-liao-lighting/project-lujiazui.html">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./index.html" aria-label="廖嘉皇照明設計，首頁">
+      <span aria-hidden="true">Chia Huang Liao</span>
+      <span aria-hidden="true">廖嘉皇照明設計</span>
+    </a>
+    <nav aria-label="主要導航">
+      <a href="./index.html">首頁</a><a href="./work.html" aria-current="true">作品</a><a href="./awards.html">獲獎專案</a><a href="./profile.html">個人簡介</a><a href="./contact.html">聯絡</a></nav>
+  </header>
+  <main id="main">
+    <article class="case wrap">
+      
+      <div class="page-return"><a href="./work.html" class="project-return">← 返回作品列表</a></div><header class="case-header">
+        <h1>Green Massage 青籟養身 · 陸家嘴店</h1>
+        <p class="case-meta">上海陸家嘴 · 文化商業辦公 · 2021 開業</p></header>
+
+      <section class="case-notes" aria-label="照明設計說明">
+        <div class="case-text"><h2>設計理念</h2><p>城市中，五光十色的斑斕是文明生活的進步璀璨，而「黑」褪去了視覺的既定習慣，隱身在水泥叢林中，包容的接納所有疲憊的身軀。照明思考以沉浸式互動在黑暗中的純淨的光該如何表現。</p></div><aside aria-label="專案分工">
+          <h2>專案分工</h2>
+          <dl class="credits"><div><dt>室內設計</dt><dd>朱周空間設計</dd></div><div><dt>照明設計</dt><dd>朱彤雲、廖嘉皇</dd></div><div><dt>攝影</dt><dd>蔡雲普</dd></div></dl></aside>
+      </section>
+
+      
+      
+      <div class="case-hero"><figure><img src="./images/lujiazui-1.webp" width="1080" height="1439" alt="Green Massage 青籟養身 · 陸家嘴店 · 入口與牆面" loading="lazy"><figcaption>入口與牆面</figcaption></figure></div><div class="case-gallery"><figure><img src="./images/lujiazui-4.webp" width="1459" height="689" alt="Green Massage 青籟養身 · 陸家嘴店 · 休憩空間" loading="lazy"><figcaption>休憩空間</figcaption></figure><figure><img src="./images/lujiazui-5.webp" width="1080" height="1439" alt="Green Massage 青籟養身 · 陸家嘴店 · 弧形牆面" loading="lazy"><figcaption>弧形牆面</figcaption></figure><figure><img src="./images/lujiazui-6.webp" width="1080" height="1439" alt="Green Massage 青籟養身 · 陸家嘴店 · 走廊" loading="lazy"><figcaption>走廊</figcaption></figure><figure><img src="./images/lujiazui-3.webp" width="1542" height="763" alt="Green Massage 青籟養身 · 陸家嘴店 · 平面分區" loading="lazy"><figcaption>平面分區</figcaption></figure><figure><img src="./images/lujiazui-2.webp" width="1766" height="804" alt="Green Massage 青籟養身 · 陸家嘴店 · 參考意向" loading="lazy"><figcaption>參考意向</figcaption></figure></div><div class="case-bottom">
+        <a href="https://www.vermilionzhou.com/work/chotto-motto-j2cda-abnbw-wgkay-lcn6r">朱周空間設計 · 專案原刊</a>
+        <div class="case-links">
+          <a href="./project-hotel.html" data-next-project="">下一個作品 · 全季酒店 5.0</a>
+          <a href="./contact.html">洽談專案</a>
+        </div>
+      <a href="./work.html" class="project-return">← 返回作品列表</a></div>
+    </article>
+  </main>
+  <footer class="site-footer wrap">
+    <span>廖嘉皇照明設計</span>
+    <a href="./work.html">查看全部作品</a>
+  <a href="./index.html">返回首頁</a></footer>
+<script>
+function updateProjectReturn(article, fromAwards, awardsUrl, workUrl) {
+  if (!article) return;
+  for (const link of article.querySelectorAll('.project-return')) {
+    link.href = fromAwards ? awardsUrl : workUrl;
+    link.textContent = fromAwards ? '← 返回獲獎專案' : '← 返回作品列表';
+  }
+  for (const link of article.querySelectorAll('.case-bottom a[data-next-project]')) {
+    const base = link.getAttribute('href').split('?')[0];
+    link.setAttribute('href', base + (fromAwards ? '?from=awards' : ''));
+  }
+}
+
+const fromAwards = new URLSearchParams(location.search).get('from') === 'awards';
+updateProjectReturn(document.querySelector('.case'), fromAwards, './awards.html', './work.html');
+if (fromAwards) {
+  document.querySelector('header nav a[aria-current]').removeAttribute('aria-current');
+  document.querySelector('header nav a[href="./awards.html"]').setAttribute('aria-current', 'true');
+}
+</script></body>
+</html>

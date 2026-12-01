@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="廖嘉皇照明設計的專案作品、獲獎專案與合作聯絡方式。 Interior Lighting · Chia Huang Liao, Interior &amp; Theatre Lighting Designer.">
+  <title>浦發大廈 · 廖嘉皇照明設計 | Interior Lighting · Chia Huang Liao</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./filters.js" defer></script>
+  <link rel="canonical" href="https://a4644617-gif.github.io/chia-huang-liao-lighting/project-pufa.html">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./index.html" aria-label="廖嘉皇照明設計，首頁">
+      <span aria-hidden="true">Chia Huang Liao</span>
+      <span aria-hidden="true">廖嘉皇照明設計</span>
+    </a>
+    <nav aria-label="主要導航">
+      <a href="./index.html">首頁</a><a href="./work.html" aria-current="true">作品</a><a href="./awards.html">獲獎專案</a><a href="./profile.html">個人簡介</a><a href="./contact.html">聯絡</a></nav>
+  </header>
+  <main id="main"><article class="case wrap"><div class="page-return"><a href="./work.html" class="project-return">← 返回作品列表</a></div><header class="case-header"><h1>浦發大廈</h1><p class="case-meta">上海 · 文化商業辦公 · <time datetime="2020">2020</time></p></header><section class="case-notes"><div class="case-text"><h2>設計理念</h2><p>座於市中心地段，參考原始建築並以ART Deco為理念，重新定義現代的辦公大樓。照明設計根據室內佈局設計及樓棟使用習慣，制定樣板層照度標準及1F公區整體照明、場景方案，並強調ART Deco 的質感。</p></div><aside><dl class="credits"><div><dt>照明設計</dt><dd>朱彤雲、廖嘉皇</dd></div><div><dt>室內設計</dt><dd>朱周空間設計</dd></div><div><dt>資料來源</dt><dd><a href="https://www.vermilionzhou.com/office/project-one-b98cc-ld34y">專案原刊</a></dd></div></dl></aside></section><div class="case-hero"><figure><img src="./images/portfolio-083.webp" width="1080" height="1013" alt="浦發大廈 · 專案影像" loading="lazy"></figure></div><div class="case-gallery"><figure><img src="./images/portfolio-080.webp" width="1080" height="1620" alt="浦發大廈 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-084.webp" width="1080" height="1620" alt="浦發大廈 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-081.webp" width="1080" height="711" alt="浦發大廈 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-082.webp" width="1080" height="732" alt="浦發大廈 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-085.webp" width="1168" height="820" alt="浦發大廈 · 照明設計表" loading="lazy"><figcaption>照明設計表</figcaption></figure></div><div class="case-bottom"><a href="./project-hworld.html" data-next-project="">下一個作品 · 華住集團全球總部</a><a href="./contact.html">洽談專案</a><a href="./work.html" class="project-return">← 返回作品列表</a></div></article></main>
+  <footer class="site-footer wrap">
+    <span>廖嘉皇照明設計</span>
+    <a href="./work.html">查看全部作品</a>
+  <a href="./index.html">返回首頁</a></footer>
+<script>
+function updateProjectReturn(article, fromAwards, awardsUrl, workUrl) {
+  if (!article) return;
+  for (const link of article.querySelectorAll('.project-return')) {
+    link.href = fromAwards ? awardsUrl : workUrl;
+    link.textContent = fromAwards ? '← 返回獲獎專案' : '← 返回作品列表';
+  }
+  for (const link of article.querySelectorAll('.case-bottom a[data-next-project]')) {
+    const base = link.getAttribute('href').split('?')[0];
+    link.setAttribute('href', base + (fromAwards ? '?from=awards' : ''));
+  }
+}
+
+const fromAwards = new URLSearchParams(location.search).get('from') === 'awards';
+updateProjectReturn(document.querySelector('.case'), fromAwards, './awards.html', './work.html');
+if (fromAwards) {
+  document.querySelector('header nav a[aria-current]').removeAttribute('aria-current');
+  document.querySelector('header nav a[href="./awards.html"]').setAttribute('aria-current', 'true');
+}
+</script></body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="廖嘉皇照明設計的專案作品、獲獎專案與合作聯絡方式。 Theatre Lighting · Chia Huang Liao, Interior &amp; Theatre Lighting Designer.">
+  <title>《來了！來了！從高山上重重地落下來了！》 · 廖嘉皇照明設計 | Theatre Lighting · Chia Huang Liao</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./filters.js" defer></script>
+  <link rel="canonical" href="https://a4644617-gif.github.io/chia-huang-liao-lighting/project-mountain.html">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./index.html" aria-label="廖嘉皇照明設計，首頁">
+      <span aria-hidden="true">Chia Huang Liao</span>
+      <span aria-hidden="true">廖嘉皇照明設計</span>
+    </a>
+    <nav aria-label="主要導航">
+      <a href="./index.html">首頁</a><a href="./work.html" aria-current="true">作品</a><a href="./awards.html">獲獎專案</a><a href="./profile.html">個人簡介</a><a href="./contact.html">聯絡</a></nav>
+  </header>
+  <main id="main"><article class="case wrap"><div class="page-return"><a href="./work.html" class="project-return">← 返回作品列表</a></div><header class="case-header"><h1>《來了！來了！從高山上重重地落下來了！》</h1><p class="case-meta">納豆劇場 · 劇場燈光 · <time datetime="2018">2018</time></p></header><section class="case-notes"><div class="case-text"><h2>設計理念</h2><p>古老傳說的寓言故事，究竟是否真的存在於現實之中？</p></div><aside><dl class="credits"><div><dt>燈光設計</dt><dd>廖嘉皇</dd></div><div><dt>作品出處</dt><dd><a href="https://www.behance.net/a46446177f28">Behance 劇場作品集</a></dd></div><div><dt>製作團隊</dt><dd>盜火劇團</dd></div><div><dt>資料來源</dt><dd><a href="https://archive.ncafroc.org.tw/result?id=c19fd49b04d949dc8367f040b0035a1e">專案原刊</a></dd></div></dl></aside></section><div class="case-hero"><figure><img src="./images/mountain-stage-cover.webp" width="1600" height="1257" alt="《來了！來了！從高山上重重地落下來了！》 · 演出海報" loading="lazy" class="stage-cover"></figure></div><div class="case-gallery"><figure><img src="./images/324208aed875b310d15c.webp" width="1350" height="896" alt="《來了！來了！從高山上重重地落下來了！》 · 演出紀錄 1" loading="lazy"></figure><figure><img src="./images/ad18deec360c01541fd7.webp" width="1350" height="900" alt="《來了！來了！從高山上重重地落下來了！》 · 演出紀錄 2" loading="lazy"></figure><figure><img src="./images/9a3a85aaacd3d12123da.webp" width="1350" height="900" alt="《來了！來了！從高山上重重地落下來了！》 · 演出紀錄 3" loading="lazy"></figure><figure><img src="./images/2a0a0a20e9f05aeb4518.webp" width="1134" height="756" alt="《來了！來了！從高山上重重地落下來了！》 · 演出紀錄 4" loading="lazy"></figure></div><div class="case-bottom"><a href="./project-jurors.html" data-next-project="">下一個作品 · 《十二怒漢》</a><a href="./contact.html">洽談專案</a><a href="./work.html" class="project-return">← 返回作品列表</a></div></article></main>
+  <footer class="site-footer wrap">
+    <span>廖嘉皇照明設計</span>
+    <a href="./work.html">查看全部作品</a>
+  <a href="./index.html">返回首頁</a></footer>
+<script>
+function updateProjectReturn(article, fromAwards, awardsUrl, workUrl) {
+  if (!article) return;
+  for (const link of article.querySelectorAll('.project-return')) {
+    link.href = fromAwards ? awardsUrl : workUrl;
+    link.textContent = fromAwards ? '← 返回獲獎專案' : '← 返回作品列表';
+  }
+  for (const link of article.querySelectorAll('.case-bottom a[data-next-project]')) {
+    const base = link.getAttribute('href').split('?')[0];
+    link.setAttribute('href', base + (fromAwards ? '?from=awards' : ''));
+  }
+}
+
+const fromAwards = new URLSearchParams(location.search).get('from') === 'awards';
+updateProjectReturn(document.querySelector('.case'), fromAwards, './awards.html', './work.html');
+if (fromAwards) {
+  document.querySelector('header nav a[aria-current]').removeAttribute('aria-current');
+  document.querySelector('header nav a[href="./awards.html"]').setAttribute('aria-current', 'true');
+}
+</script></body>
+</html>

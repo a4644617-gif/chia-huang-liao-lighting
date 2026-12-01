@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a4644617-gif.github.io/chia-huang-liao-lighting/sitemap.xml

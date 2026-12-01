@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="廖嘉皇照明設計的專案作品、獲獎專案與合作聯絡方式。 Interior Lighting · Chia Huang Liao, Interior &amp; Theatre Lighting Designer.">
+  <title>外灘花間堂酒店 · 廖嘉皇照明設計 | Interior Lighting · Chia Huang Liao</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./filters.js" defer></script>
+  <link rel="canonical" href="https://a4644617-gif.github.io/chia-huang-liao-lighting/project-blossom.html">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./index.html" aria-label="廖嘉皇照明設計，首頁">
+      <span aria-hidden="true">Chia Huang Liao</span>
+      <span aria-hidden="true">廖嘉皇照明設計</span>
+    </a>
+    <nav aria-label="主要導航">
+      <a href="./index.html">首頁</a><a href="./work.html" aria-current="true">作品</a><a href="./awards.html">獲獎專案</a><a href="./profile.html">個人簡介</a><a href="./contact.html">聯絡</a></nav>
+  </header>
+  <main id="main"><article class="case wrap"><div class="page-return"><a href="./work.html" class="project-return">← 返回作品列表</a></div><header class="case-header"><h1>外灘花間堂酒店</h1><p class="case-meta">上海 · 酒店餐飲 · <time datetime="2021">2021</time></p></header><section class="case-notes"><div class="case-text"><h2>設計理念</h2><p>燈光弱化整體環境亮度，以溫暖的間接光與局部重點光勾勒黃銅、花藝及藝術等陳設，讓材質在明暗中呈現細膩層次。</p></div><aside><dl class="credits"><div><dt>照明設計</dt><dd>朱彤雲、廖嘉皇</dd></div><div><dt>室內設計</dt><dd>朱周空間設計</dd></div><div><dt>資料來源</dt><dd><a href="https://frameweb.com/project/blossom-house-shanghai-on-the-bund">專案原刊</a></dd></div></dl></aside></section><div class="case-hero"><figure><img src="./images/portfolio-034.webp" width="1080" height="810" alt="外灘花間堂酒店 · 專案影像" loading="lazy"></figure></div><div class="case-gallery"><figure><img src="./images/portfolio-036.webp" width="1080" height="435" alt="外灘花間堂酒店 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-032.webp" width="1080" height="1350" alt="外灘花間堂酒店 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-033.webp" width="1080" height="1439" alt="外灘花間堂酒店 · 專案影像" loading="lazy"></figure><figure><img src="./images/portfolio-035.webp" width="1080" height="1318" alt="外灘花間堂酒店 · 專案影像" loading="lazy"></figure></div><div class="case-bottom"><a href="./project-intercity.html" data-next-project="">下一個作品 · 深圳城際酒店</a><a href="./contact.html">洽談專案</a><a href="./work.html" class="project-return">← 返回作品列表</a></div></article></main>
+  <footer class="site-footer wrap">
+    <span>廖嘉皇照明設計</span>
+    <a href="./work.html">查看全部作品</a>
+  <a href="./index.html">返回首頁</a></footer>
+<script>
+function updateProjectReturn(article, fromAwards, awardsUrl, workUrl) {
+  if (!article) return;
+  for (const link of article.querySelectorAll('.project-return')) {
+    link.href = fromAwards ? awardsUrl : workUrl;
+    link.textContent = fromAwards ? '← 返回獲獎專案' : '← 返回作品列表';
+  }
+  for (const link of article.querySelectorAll('.case-bottom a[data-next-project]')) {
+    const base = link.getAttribute('href').split('?')[0];
+    link.setAttribute('href', base + (fromAwards ? '?from=awards' : ''));
+  }
+}
+
+const fromAwards = new URLSearchParams(location.search).get('from') === 'awards';
+updateProjectReturn(document.querySelector('.case'), fromAwards, './awards.html', './work.html');
+if (fromAwards) {
+  document.querySelector('header nav a[aria-current]').removeAttribute('aria-current');
+  document.querySelector('header nav a[href="./awards.html"]').setAttribute('aria-current', 'true');
+}
+</script></body>
+</html>
