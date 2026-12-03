@@ -144,7 +144,7 @@ nav a:hover, nav a:focus-visible { text-decoration: underline; }
 
 .project-photos img:only-child {display:block}
 .project:has(.project-caption:first-child) {border-top:1px solid var(--line)}
-.case-hero img, .case-gallery img { width: auto; max-width: 100%; margin-inline: auto; }
+.case-hero img:not([srcset]), .case-gallery img:not([srcset]) { width: auto; max-width: 100%; margin-inline: auto; }
 
 .project {padding-block:.85rem 1rem;border-top:1px solid var(--line)}
 .project-grid {column-gap:2rem;row-gap:.75rem}
